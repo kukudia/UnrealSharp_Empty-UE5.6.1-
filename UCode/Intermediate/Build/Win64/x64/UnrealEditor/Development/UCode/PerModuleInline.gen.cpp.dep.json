@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ucode\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\ucodeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ucode\\definitions.ucode.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\ai\\combatenemyspawner.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\ucodeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ucode\\definitions.ucode.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\ai\\combatenemyspawner.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\interfaces\\combatactivatable.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatactivatable.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatenemyspawner.generated.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\components\\capsulecomponent.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\components\\shapecomponent.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\shapecomponent.generated.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\capsulecomponent.generated.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\components\\arrowcomponent.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\arrowcomponent.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\ai\\combatenemy.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\interfaces\\combatattacker.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatattacker.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\interfaces\\combatdamageable.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatdamageable.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatenemy.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+	"SourceFiles": [
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Source\\UCode\\UCode.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpAsync\\UnrealSharpAsync.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpBinds\\UnrealSharpBinds.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpBlueprint\\UnrealSharpBlueprint.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpCompiler\\UnrealSharpCompiler.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpCore\\UnrealSharpCore.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpEditor\\UnrealSharpEditor.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpProcHelper\\UnrealSharpProcHelper.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpRuntimeGlue\\UnrealSharpRuntimeGlue.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Plugins\\UnrealSharp\\Source\\UnrealSharpUtilities\\UnrealSharpUtilities.Build.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Source\\UCode.Target.cs",
+		"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\Source\\UCodeEditor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}

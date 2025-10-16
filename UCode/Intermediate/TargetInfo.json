@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "UCode",
+			"Path": "..\\Source\\UCode.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "UCodeEditor",
+			"Path": "..\\Source\\UCodeEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

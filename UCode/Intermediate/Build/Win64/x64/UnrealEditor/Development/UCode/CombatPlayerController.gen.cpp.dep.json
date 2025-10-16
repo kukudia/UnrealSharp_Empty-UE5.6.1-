@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatplayercontroller.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\ucodeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ucode\\definitions.ucode.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\combatplayercontroller.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatplayercontroller.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

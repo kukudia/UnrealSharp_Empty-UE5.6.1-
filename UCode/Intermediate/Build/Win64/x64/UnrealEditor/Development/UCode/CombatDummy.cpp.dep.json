@@ -1,0 +1,23 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\gameplay\\combatdummy.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\ucodeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ucode\\definitions.ucode.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\gameplay\\combatdummy.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\variant_combat\\interfaces\\combatdamageable.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatdamageable.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\combatdummy.generated.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\physicsengine\\physicsconstraintcomponent.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\physicsengine\\constraintinstance.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\physicsengine\\constraintdrives.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\constraintdrives.generated.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\constraintinstance.generated.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\physicsconstraintcomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

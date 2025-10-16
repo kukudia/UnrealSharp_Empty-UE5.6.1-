@@ -1,0 +1,1582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\UCode.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\UCode.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\UCodeEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Plugins">
+      <UniqueIdentifier>{BB38096A-B391-30DC-A0D4-4F3EA6B44507}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\UnrealSharp">
+      <UniqueIdentifier>{03920E59-A63C-3224-A494-2DC542CC02B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\UnrealSharp\Source">
+      <UniqueIdentifier>{2192D443-6827-3FD4-9241-1F346E382598}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpAsync">
+      <UniqueIdentifier>{94A1E54A-185C-3B4A-821C-096F241C6ADC}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\UnrealSharpAsync.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync</Filter>
+    </None>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpAsync\Private">
+      <UniqueIdentifier>{7DB0CC79-F4C4-3D56-89EC-656BD809F3A4}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Private\CSAsyncActionBase.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Private\CSAsyncLoadPrimaryDataAssets.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Private\CSAsyncLoadSoftObjectPtr.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Private\UnrealSharpAsync.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpAsync\Public">
+      <UniqueIdentifier>{B6FC9820-B7A2-3163-875B-E0FA70C29E97}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Public\CSAsyncActionBase.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Public\CSAsyncLoadPrimaryDataAssets.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Public\CSAsyncLoadSoftObjectPtr.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpAsync\Public\UnrealSharpAsync.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpAsync\Public</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\UnrealSharp\UnrealSharp.uplugin">
+      <Filter>Plugins\UnrealSharp</Filter>
+    </None>
+    <Filter Include="Plugins\UnrealSharp\Config">
+      <UniqueIdentifier>{EB657A27-0402-31E8-AB84-115EEBF11F50}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\UnrealSharp\Config\Default.UnrealSharpTypes.json">
+      <Filter>Plugins\UnrealSharp\Config</Filter>
+    </None>
+    <None Include="..\..\Plugins\UnrealSharp\Config\DefaultUnrealSharp.ini">
+      <Filter>Plugins\UnrealSharp\Config</Filter>
+    </None>
+    <None Include="..\..\Plugins\UnrealSharp\Config\FilterPlugin.ini">
+      <Filter>Plugins\UnrealSharp\Config</Filter>
+    </None>
+    <Filter Include="Plugins\UnrealSharp\Resources">
+      <UniqueIdentifier>{D01B7858-0940-39E3-9AAD-A21D2798F253}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\UnrealSharp\Resources\Icon128.png">
+      <Filter>Plugins\UnrealSharp\Resources</Filter>
+    </None>
+    <None Include="..\..\Plugins\UnrealSharp\Resources\Icon_Default_40x.png">
+      <Filter>Plugins\UnrealSharp\Resources</Filter>
+    </None>
+    <None Include="..\..\Plugins\UnrealSharp\Resources\Icon_Fail_40x.png">
+      <Filter>Plugins\UnrealSharp\Resources</Filter>
+    </None>
+    <None Include="..\..\Plugins\UnrealSharp\Resources\Icon_Modified_40x.png">
+      <Filter>Plugins\UnrealSharp\Resources</Filter>
+    </None>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpBinds">
+      <UniqueIdentifier>{7E05A642-6548-3437-9807-4A90CB6209BC}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\UnrealSharpBinds.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds</Filter>
+    </None>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpBinds\Private">
+      <UniqueIdentifier>{57324935-0525-38A9-BE8B-88E870B4BBA1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\Private\CSBindsManager.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\Private\CSExportedFunction.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\Private\UnrealSharpBinds.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpBinds\Public">
+      <UniqueIdentifier>{26B61609-A24F-31CE-895A-6C34D8CE27BD}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\Public\CSBindsManager.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\Public\CSExportedFunction.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBinds\Public\UnrealSharpBinds.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBinds\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpBlueprint">
+      <UniqueIdentifier>{F2123A1C-3E71-34AB-94CC-8DE5EAE7BAE9}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\K2Node_CSAsyncAction.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\K2Node_CSAsyncAction.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\K2Node_CSCancellableAsyncAction.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\K2Node_CSCancellableAsyncAction.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\UnrealSharpBlueprint.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </None>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\UnrealSharpBlueprint.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpBlueprint\UnrealSharpBlueprint.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpBlueprint</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCompiler">
+      <UniqueIdentifier>{23EBED51-0CEF-35A6-AC1B-87716411ADBF}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\CSBlueprintCompiler.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\CSBlueprintCompiler.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\CSCompilerContext.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\CSCompilerContext.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\UnrealSharpCompiler.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </None>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\UnrealSharpCompiler.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCompiler\UnrealSharpCompiler.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCompiler</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore">
+      <UniqueIdentifier>{492EFB1E-9380-3FDD-9FCD-A5F243BC91EC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSAssembly.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSAssembly.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSFieldName.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSFieldName.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSManagedCallbacksCache.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSManagedDelegate.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSManagedDelegate.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSManagedGCHandle.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSManager.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSManager.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSNamespace.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSNamespace.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSUnmanagedDataStore.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSUnrealSharpSettings.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\CSUnrealSharpSettings.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\UnrealSharpCore.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </None>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\UnrealSharpCore.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\UnrealSharpCore.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Export">
+      <UniqueIdentifier>{F51A4F19-3CE0-304A-AECB-4AFD954339C1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\AsyncExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\AsyncExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\CSTimerExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\CSTimerExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FArrayPropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FArrayPropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FBoolPropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FBoolPropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FCSManagedCallbacksExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FCSManagedCallbacksExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FCSManagerExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FCSManagerExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FCSTypeRegistryExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FCSTypeRegistryExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FEditorDelegatesExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FEditorDelegatesExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FFieldPathExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FFieldPathExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FInstancedStructExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FInstancedStructExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMapPropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMapPropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMatrixExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMatrixExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMsgExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMsgExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMulticastDelegatePropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FMulticastDelegatePropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FNameExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FNameExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FOptionalPropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FOptionalPropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FPropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FPropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FRandomStreamExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FRandomStreamExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FRotatorExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FRotatorExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptArrayExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptArrayExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptDelegateExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptDelegateExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptMapHelperExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptMapHelperExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptSetExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FScriptSetExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FSetPropertyExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FSetPropertyExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FSoftObjectPtrExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FSoftObjectPtrExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FStringExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FStringExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FSubsystemCollectionBaseRefExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FSubsystemCollectionBaseRefExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FTextExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FTextExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FVectorExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FVectorExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FWeakObjectPtrExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FWeakObjectPtrExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FWorldDelegatesExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\FWorldDelegatesExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\GEditorExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\GEditorExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\GEngineExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\GEngineExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\IRefCountedObjectExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\IRefCountedObjectExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\ManagedHandleExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\ManagedHandleExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\TPersistentObjectPtrExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\TPersistentObjectPtrExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\TSharedPtrExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\TSharedPtrExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\TStrongObjectPtrExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\TStrongObjectPtrExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UAssetManagerExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UAssetManagerExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UClassExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UClassExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UCoreUObjectExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UCoreUObjectExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UDataTableExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UDataTableExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UEnhancedInputComponentExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UEnhancedInputComponentExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UEnumExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UEnumExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UFunctionExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UFunctionExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UGameInstanceExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UGameInstanceExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UInputComponentExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UInputComponentExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\ULocalPlayerExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\ULocalPlayerExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UObjectExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UObjectExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UScriptStructExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UScriptStructExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UStructExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UStructExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UWorldExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Export\UWorldExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Export</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions">
+      <UniqueIdentifier>{AF9BC99D-FFC1-31BD-8230-08EC5D956284}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions">
+      <UniqueIdentifier>{CF5AD581-6FA5-3202-A32F-E30C10AAAF49}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions\CSBlueprintAsyncActionBase.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions\CSBlueprintAsyncActionBase.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions\CSCancellableAsyncAction.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions\CSCancellableAsyncAction.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\BlueprintActions</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DataAssets">
+      <UniqueIdentifier>{5F6B34E1-D14A-3637-AA39-F054CFF8C7AC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DataAssets\CSPrimaryDataAsset.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DataAssets</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DataAssets\CSPrimaryDataAsset.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DataAssets</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DeveloperSettings">
+      <UniqueIdentifier>{8A7CEEB1-8136-3713-B5ED-D016A63A94BA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DeveloperSettings\CSDeveloperSettings.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DeveloperSettings</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DeveloperSettings\CSDeveloperSettings.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\DeveloperSettings</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries">
+      <UniqueIdentifier>{B299EEF8-36EC-337F-BC75-759EAA6AEFF8}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSActorComponentExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSActorComponentExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSActorExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSActorExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSDataTableExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSDataTableExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSGameplayTagContainerExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSGameplayTagContainerExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSGameplayTagExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSGameplayTagExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSInputEventExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSKeyEventExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSKeyExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSMovementComponentExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSMovementComponentExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSObjectExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSObjectExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSPackageNameExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSPackageNameExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSQuatExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSQuatExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSSoftObjectPathExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSSoftObjectPathExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSSystemExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSSystemExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSUserWidgetExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSUserWidgetExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSWorldExtensions.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries\CSWorldExtensions.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Libraries</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Replication">
+      <UniqueIdentifier>{248E5B05-47E2-3FBA-B065-1E7B33674D8C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Replication\CSReplicatedObject.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Replication</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Replication\CSReplicatedObject.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Replication</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems">
+      <UniqueIdentifier>{3BF26B8B-6AA8-39F8-8734-D86D58FE8356}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSEngineSubsystem.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSEngineSubsystem.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSGameInstanceSubsystem.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSGameInstanceSubsystem.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSLocalPlayerSubsystem.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSLocalPlayerSubsystem.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSWorldSubsystem.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\CSWorldSubsystem.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\SubsystemCollectionBaseRef.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\SubsystemUtils.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems\SubsystemUtils.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Extensions\Subsystems</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator">
+      <UniqueIdentifier>{A4F26BF1-1DDA-3EC5-8DA8-8103E62A0324}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSBlueprint.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSBlueprint.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSClass.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSClass.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSEnum.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSEnum.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSInterface.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSInterface.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSManagedTypeInterface.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSManagedTypeInterface.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSScriptStruct.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSScriptStruct.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSSkeletonClass.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\CSSkeletonClass.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\ManagedReferencesCollection.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\ManagedReferencesCollection.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories">
+      <UniqueIdentifier>{D12AE418-C0B2-317B-B379-343DB2D8976F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\CSFunctionFactory.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\CSFunctionFactory.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\CSPropertyFactory.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\CSPropertyFactory.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators">
+      <UniqueIdentifier>{3EC764C4-A324-3EE2-BCCD-0FFB31F3C5CE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSArrayPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSArrayPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSBoolPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSBoolPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSClassPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSClassPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSCommonPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSCommonPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSDefaultComponentPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSDefaultComponentPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSDelegateBasePropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSDelegateBasePropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSDelegatePropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSDelegatePropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSEnumPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSEnumPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSMapPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSMapPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSMulticastDelegatePropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSMulticastDelegatePropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSObjectPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSObjectPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSOptionalPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSOptionalPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSScriptInterfacePropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSScriptInterfacePropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSSetPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSSetPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSSimplePropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSSimplePropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSSoftClassPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSSoftClassPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSStructPropertyGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators\CSStructPropertyGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Factories\PropertyGenerators</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions">
+      <UniqueIdentifier>{F2E37388-8294-3861-B375-FA8EA09A2172}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions\CSFunction.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions\CSFunction.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions\CSFunction_Params.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions\CSFunction_Params.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Functions</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties">
+      <UniqueIdentifier>{97536466-B46A-396D-A57E-E52B953F8879}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties\CSGetterSetterProperty.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties\PropertyGeneratorManager.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties\PropertyGeneratorManager.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Properties</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register">
+      <UniqueIdentifier>{42AFD722-8A45-32F8-9910-4BD00F2E203F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSBuilderManager.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSBuilderManager.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedClassBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedClassBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedDelegateBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedDelegateBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedEnumBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedEnumBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedInterfaceBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedInterfaceBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedStructBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedStructBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedTypeBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSGeneratedTypeBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSMetaDataUtils.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSMetaDataUtils.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSSimpleConstructionScriptBuilder.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\CSSimpleConstructionScriptBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData">
+      <UniqueIdentifier>{4D289456-80B9-3417-8223-05C4A256F82A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSClassMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSClassMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSClassPropertyMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSClassPropertyMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSContainerBaseMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSContainerBaseMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSDefaultComponentMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSDefaultComponentMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSDelegateMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSDelegateMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSDelegatePropertyMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSDelegatePropertyMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSEnumMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSEnumMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSEnumPropertyMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSEnumPropertyMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSFunctionMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSFunctionMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSInterfaceMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSInterfaceMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSMapPropertyMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSMapPropertyMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSMemberMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSMemberMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSObjectMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSObjectMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSPropertyMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSPropertyMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSPropertyType.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSStructMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSStructMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSStructPropertyMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSStructPropertyMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSTypeReferenceMetaData.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSTypeReferenceMetaData.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSUnrealType.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData\CSUnrealType.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\MetaData</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo">
+      <UniqueIdentifier>{0F7C02A8-7BF2-3DB2-9DFC-3CB2CEA4BF11}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo\CSClassInfo.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo\CSClassInfo.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo\CSManagedTypeInfo.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo\CSManagedTypeInfo.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\TypeGenerator\Register\TypeInfo</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpCore\Utils">
+      <UniqueIdentifier>{E909BA97-8587-3F73-B7F2-DE21B679FB4C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Utils\CSClassUtilities.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Utils</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpCore\Utils\CSClassUtilities.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpCore\Utils</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpEditor">
+      <UniqueIdentifier>{F349E322-ABA6-3FAD-A0E0-5F04E02A9787}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\CSStyle.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\CSStyle.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\CSUnrealSharpEditorCommands.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\CSUnrealSharpEditorCommands.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\CSUnrealSharpEditorSettings.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\CSUnrealSharpEditorSettings.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\UnrealSharpEditor.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </None>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\UnrealSharpEditor.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\UnrealSharpEditor.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\UnrealSharpEditorModuleExporter.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\UnrealSharpEditorModuleExporter.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpEditor\AssetActions">
+      <UniqueIdentifier>{3508E42A-0F8D-36C3-99B9-CFF2ECD8198B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\AssetActions\CSAssetTypeAction_CSBlueprint.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\AssetActions</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\AssetActions\CSAssetTypeAction_CSBlueprint.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\AssetActions</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpEditor\Extensions">
+      <UniqueIdentifier>{3FF983DE-3803-3E64-A820-48CC8AF39B88}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\Extensions\CSEditorSubsystem.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\Extensions</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpEditor\Plugins">
+      <UniqueIdentifier>{0375E299-63BC-315E-B813-A31B91B5EBB6}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\Plugins\CSPluginTemplateDescription.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\Plugins</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\Plugins\CSPluginTemplateDescription.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\Plugins</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpEditor\Slate">
+      <UniqueIdentifier>{463B3884-A92A-34E5-BCD0-A8CF2ED3D810}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\Slate\CSNewProjectWizard.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\Slate</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpEditor\Slate\CSNewProjectWizard.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpEditor\Slate</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpProcHelper">
+      <UniqueIdentifier>{57ED5EA6-993B-355C-A8C0-874700203CAC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpProcHelper\CSProcHelper.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpProcHelper</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpProcHelper\CSProcHelper.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpProcHelper</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpProcHelper\UnrealSharpProcHelper.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpProcHelper</Filter>
+    </None>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpProcHelper\UnrealSharpProcHelper.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpProcHelper</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpProcHelper\UnrealSharpProcHelper.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpProcHelper</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue">
+      <UniqueIdentifier>{B6FE92D4-BD61-3027-AB5E-92BBD1816AD0}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\UnrealSharpRuntimeGlue.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue</Filter>
+    </None>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private">
+      <UniqueIdentifier>{6ABF1BA5-4C0E-3EFA-A9F4-B298F5C1CB58}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\CSGlueGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\CSRuntimeGlueSettings.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\UnrealSharpRuntimeGlue.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators">
+      <UniqueIdentifier>{35C7877E-FD02-3435-8FDB-E0C080817732}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators\CSAssetManagerGlueGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators\CSGameplayTagsGlueGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators\CSTraceTypeQueryGlueGenerator.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Private\DefaultGenerators</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public">
+      <UniqueIdentifier>{D850AC96-D219-3B89-BBDF-A2398D317C32}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\CSGlueGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\CSRuntimeGlueSettings.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\CSScriptBuilder.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\UnrealSharpRuntimeGlue.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators">
+      <UniqueIdentifier>{072E0076-33A5-3EAE-98F5-7D6BAF868DCA}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators\CSAssetManagerGlueGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators\CSGameplayTagsGlueGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators\CSTraceTypeQueryGlueGenerator.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpRuntimeGlue\Public\DefaultGenerators</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\UnrealSharp\Source\UnrealSharpUtilities">
+      <UniqueIdentifier>{0DC97522-DD96-3866-BFF3-F313D0485262}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpUtilities\UnrealSharpUtilities.Build.cs">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpUtilities</Filter>
+    </None>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpUtilities\UnrealSharpUtilities.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpUtilities</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpUtilities\UnrealSharpUtilities.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpUtilities</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpUtilities\UnrealSharpUtils.cpp">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpUtilities</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\UnrealSharp\Source\UnrealSharpUtilities\UnrealSharpUtils.h">
+      <Filter>Plugins\UnrealSharp\Source\UnrealSharpUtilities</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode">
+      <UniqueIdentifier>{0CECDF2A-5D15-3E3E-AE75-1037B801325D}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\UCode\UCode.Build.cs">
+      <Filter>Source\UCode</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\UCode\UCode.cpp">
+      <Filter>Source\UCode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\UCode.h">
+      <Filter>Source\UCode</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\UCodeCharacter.cpp">
+      <Filter>Source\UCode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\UCodeCharacter.h">
+      <Filter>Source\UCode</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\UCodeGameMode.cpp">
+      <Filter>Source\UCode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\UCodeGameMode.h">
+      <Filter>Source\UCode</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\UCodePlayerController.cpp">
+      <Filter>Source\UCode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\UCodePlayerController.h">
+      <Filter>Source\UCode</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Combat">
+      <UniqueIdentifier>{F7F9EC7C-47C7-3C0C-882D-D8EE44A1883A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\UCode\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\UCode\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\UCode\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\UCode\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\UCode\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\UCode\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Combat\AI">
+      <UniqueIdentifier>{19C29C52-E3BF-3D3D-B84C-F0E751677371}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\UCode\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Combat\Animation">
+      <UniqueIdentifier>{8624D4A5-03A8-35EB-9440-35BB93533AAC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\UCode\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\UCode\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Animation\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\UCode\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Animation\AnimNotify_CheckCombo.h">
+      <Filter>Source\UCode\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Animation\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\UCode\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Animation\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\UCode\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Combat\Gameplay">
+      <UniqueIdentifier>{B01D313C-9974-32E7-A127-C37F65FA6F61}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatActivationVolume.cpp">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatActivationVolume.h">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatCheckpointVolume.cpp">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatCheckpointVolume.h">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatDamageableBox.cpp">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatDamageableBox.h">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatDummy.cpp">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatDummy.h">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatLavaFloor.cpp">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Gameplay\CombatLavaFloor.h">
+      <Filter>Source\UCode\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Combat\Interfaces">
+      <UniqueIdentifier>{9222D1FB-73B8-3DE3-9AAA-F444EF22856A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Interfaces\CombatActivatable.cpp">
+      <Filter>Source\UCode\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Interfaces\CombatActivatable.h">
+      <Filter>Source\UCode\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Interfaces\CombatAttacker.cpp">
+      <Filter>Source\UCode\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Interfaces\CombatAttacker.h">
+      <Filter>Source\UCode\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\Interfaces\CombatDamageable.cpp">
+      <Filter>Source\UCode\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\Interfaces\CombatDamageable.h">
+      <Filter>Source\UCode\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Combat\UI">
+      <UniqueIdentifier>{0D14C0D0-5F79-3273-B402-3BB0F135F7E7}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Combat\UI\CombatLifeBar.cpp">
+      <Filter>Source\UCode\Variant_Combat\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Combat\UI\CombatLifeBar.h">
+      <Filter>Source\UCode\Variant_Combat\UI</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Platforming">
+      <UniqueIdentifier>{AA7C9BFC-C435-32E0-94F4-3E5BBBECA5AA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\UCode\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\UCode\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\UCode\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\UCode\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\UCode\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\UCode\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_Platforming\Animation">
+      <UniqueIdentifier>{0D4A4D78-31B0-30F1-B328-6445BEC6D471}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_Platforming\Animation\AnimNotify_EndDash.cpp">
+      <Filter>Source\UCode\Variant_Platforming\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_Platforming\Animation\AnimNotify_EndDash.h">
+      <Filter>Source\UCode\Variant_Platforming\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_SideScrolling">
+      <UniqueIdentifier>{C9F30A28-1C67-34FA-8EEA-72C87F7039AF}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\UCode\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{5B59E9B6-6AD7-39F6-8D95-11EB800842E2}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\UCode\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\UCode\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\UCode\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{72F023FF-6B6F-3781-9B19-35B51CA09B48}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\UCode\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_SideScrolling\Interfaces">
+      <UniqueIdentifier>{317F2D97-DA28-30C2-ACC1-4208B3E7075D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\Interfaces\SideScrollingInteractable.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\Interfaces\SideScrollingInteractable.h">
+      <Filter>Source\UCode\Variant_SideScrolling\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\UCode\Variant_SideScrolling\UI">
+      <UniqueIdentifier>{2B2248A2-1655-38FD-A02F-AC973534BAC5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UCode\Variant_SideScrolling\UI\SideScrollingUI.cpp">
+      <Filter>Source\UCode\Variant_SideScrolling\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\UCode\Variant_SideScrolling\UI\SideScrollingUI.h">
+      <Filter>Source\UCode\Variant_SideScrolling\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

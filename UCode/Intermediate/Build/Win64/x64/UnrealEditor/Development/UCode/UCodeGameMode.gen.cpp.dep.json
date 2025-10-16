@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\ucodegamemode.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\ucodeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ucode\\definitions.ucode.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\source\\ucode\\ucodegamemode.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "e:\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "e:\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "d:\\git_projects\\ue\\ue5_ball_game\\ucode\\intermediate\\build\\win64\\unrealeditor\\inc\\ucode\\uht\\ucodegamemode.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

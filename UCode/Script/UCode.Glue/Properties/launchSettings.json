@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "UnrealSharp": {
+      "commandName": "Executable",
+      "executablePath": "E:\\UE_5.6\\Engine\\Binaries\\Win64\\UnrealEditor.exe",
+      "commandLineArgs": "\"D:\\Git_projects\\UE\\UE5_Ball_Game\\UCode\\UCode.uproject\""
+    }
+  }
+}
